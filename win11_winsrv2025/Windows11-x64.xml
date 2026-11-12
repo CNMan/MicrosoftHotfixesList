@@ -1,32 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<hotfixlist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" updated="2026/10/13" architecture="x64" version="Windows11">
+<hotfixlist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" updated="2026/11/13" architecture="x64" version="Windows11">
 	<updates>
 		<update extract="0">
 			<kb>KB1000000</kb>
-			<date>2026/02/25</date>
-			<size>2.86 KB</size>
+			<date>2026/11/13</date>
+			<size>3.25 KB</size>
 			<category>General</category>
-			<name>Information-PleaseRead.txt</name>
+			<name>Info11-ReadMe.txt</name>
 			<description>Info to differentiate updates based on build number</description>
-			<url>https://dl.dropboxusercontent.com/s/bdr1sp6k6f0fu7m/Information-PleaseRead.txt</url>
-		</update>
-		<update extract="0">
-			<kb>KB5126653</kb>
-			<date>2026/10/12</date>
-			<size>1.13 GB</size>
-			<category>General/22621</category>
-			<name>Windows11.0-KB5126653-x64.msu</name>
-			<description>Cumulative Update for Windows 11 Versions 22H2-23H2</description>
-			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/d054caba-471e-4483-ad6e-50ff1f4b1fb9/public/windows11.0-kb5126653-x64_5935370fc4ae7f1477ab76bc8e364f7a325c1013.msu</url>
-		</update>
-		<update extract="0">
-			<kb>KB5126666</kb>
-			<date>2026/10/12</date>
-			<size>173.44 MB</size>
-			<category>General/22621</category>
-			<name>Windows11.0-KB5126666-x64.cab</name>
-			<description>Safe OS Dynamic Update for Windows 11 Versions 22H2-23H2</description>
-			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/3bcb52cd-9b7e-4535-93f9-81543209a324/public/windows11.0-kb5126666-x64_e8a15048d407f28dc673b987d5c8080ff284506f.cab</url>
+			<url>https://dl.dropboxusercontent.com/s/j6snb7acj27xr2b/Info11-ReadMe.txt</url>
 		</update>
 		<update extract="0">
 			<kb>KB5127363</kb>
@@ -47,6 +29,24 @@
 			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/7975e95d-2cd3-4091-96a9-a9650f725766/public/windows11.0-kb5127692-x64-ndp481_c8f38afceaa8bb906249ea88e6a1200049572fd3.msu</url>
 		</update>
 		<update extract="0">
+			<kb>KB5131097</kb>
+			<date>2026/11/08</date>
+			<size>176.13 MB</size>
+			<category>General/22621</category>
+			<name>Windows11.0-KB5131097-x64.cab</name>
+			<description>Safe OS Dynamic Update for Windows 11 Versions 22H2-23H2</description>
+			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/09c3606f-1c3b-47e7-a827-00df0adf95f0/public/windows11.0-kb5131097-x64_d273de729b6b52e3f4c12b9fc2799362683e4f06.cab</url>
+		</update>
+		<update extract="0">
+			<kb>KB5136483</kb>
+			<date>2026/11/13</date>
+			<size>1.07 GB</size>
+			<category>General/22621</category>
+			<name>Windows11.0-KB5136483-x64.msu</name>
+			<description>Cumulative Update for Windows 11 Versions 22H2-23H2</description>
+			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/2c9f6072-741f-458b-9656-ce6cbc1ea071/public/windows11.0-kb5136483-x64_ba42710f193f68ab43a4647e96edff6c1bab9e98.msu</url>
+		</update>
+		<update extract="0">
 			<kb>KB5027397</kb>
 			<date>2023/09/06</date>
 			<size>180 KB</size>
@@ -65,40 +65,40 @@
 			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/d8b7f92b-bd35-4b4c-96e5-46ce984b31e0/public/windows11.0-kb5043080-x64_953449672073f8fb99badb4cc6d5d7849b9c83e8.msu</url>
 		</update>
 		<update extract="0">
-			<kb>KB5127648</kb>
-			<date>2026/10/12</date>
-			<size>4.44 GB</size>
+			<kb>KB5137003</kb>
+			<date>2026/11/17</date>
+			<size>92.36 MB</size>
 			<category>General/26100</category>
-			<name>Windows11.0-KB5127648-x64.msu</name>
-			<description>Cumulative Update for Windows 11 Versions 24H2-26H2</description>
-			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/4225b261-8248-43e5-a808-34f3faafe3f6/public/windows11.0-kb5127648-x64_2b88d2d308adc938fcd4d2876a68ee0b2a3c4c09.msu</url>
-		</update>
-		<update extract="0">
-			<kb>KB5127650</kb>
-			<date>2026/09/10</date>
-			<size>17.53 MB</size>
-			<category>General/26100</category>
-			<name>Windows11.0-KB5127650-x64.cab</name>
-			<description>Setup Dynamic Update for Windows 11 Versions 24H2-25H2</description>
-			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/019a2022-8528-44c7-ae4b-8089ccd0e996/public/windows11.0-kb5127650-x64_1e7fa0c7483710dcab60ee0ef8fe15cfeabd190f.cab</url>
-		</update>
-		<update extract="0">
-			<kb>KB5127654</kb>
-			<date>2026/10/12</date>
-			<size>185.17 MB</size>
-			<category>General/26100</category>
-			<name>Windows11.0-KB5127654-x64.cab</name>
-			<description>Safe OS Dynamic Update for Windows 11 Versions 24H2-25H2</description>
-			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/f8397943-4d37-43cb-a167-74b567556f37/public/windows11.0-kb5127654-x64_87d6bc65b7b39cdd33e9570c7aff97e28ba31c2b.cab</url>
-		</update>
-		<update extract="0">
-			<kb>KB5127690</kb>
-			<date>2026/10/09</date>
-			<size>92.31 MB</size>
-			<category>General/26100</category>
-			<name>Windows11.0-KB5127690-x64-NDP481.msu</name>
+			<name>Windows11.0-KB5137003-x64-NDP481.msu</name>
 			<description>Cumulative Update for .NET Framework for Windows 11 Versions 24H2-25H2</description>
-			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/160d2d32-f1f8-42d8-8c04-db9b7c3cdb71/public/windows11.0-kb5127690-x64-ndp481_2799c97224d973d4b106f7b02cf27a493c38ed95.msu</url>
+			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/0d0fa609-2db1-4eb6-be99-53db3cb78056/public/windows11.0-kb5137003-x64-ndp481_85461ca620d33f86bac0c5ccd4edce9acfdac1d1.msu</url>
+		</update>
+		<update extract="0">
+			<kb>KB5132057</kb>
+			<date>2026/11/19</date>
+			<size>4.42 GB</size>
+			<category>General/26100</category>
+			<name>Windows11.0-KB5132057-x64.msu</name>
+			<description>Cumulative Update for Windows 11 Versions 24H2-26H2</description>
+			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/1b9e8131-8078-4e85-9ddd-0610a6441e33/public/windows11.0-kb5132057-x64_ed1098ec42ade595190d4af1134f9ea60cd242ca.msu</url>
+		</update>
+		<update extract="0">
+			<kb>KB5133853</kb>
+			<date>2026/11/08</date>
+			<size>247.33 MB</size>
+			<category>General/26100</category>
+			<name>Windows11.0-KB5133853-x64.cab</name>
+			<description>Safe OS Dynamic Update for Windows 11 Versions 24H2-25H2</description>
+			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/904bd725-1a6f-4d48-9705-542b7f05b959/public/windows11.0-kb5133853-x64_78962d5588904d315de83649140204b55a3b580e.cab</url>
+		</update>
+		<update extract="0">
+			<kb>KB5135609</kb>
+			<date>2026/11/10</date>
+			<size>18.53 MB</size>
+			<category>General/26100</category>
+			<name>Windows11.0-KB5135609-x64.cab</name>
+			<description>Setup Dynamic Update for Windows 11 Versions 24H2-25H2</description>
+			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/f9c22e3d-f747-45e6-85a2-ed7c767170fb/public/windows11.0-kb5135609-x64_86cfe8d10426ba6775d561349d16c0d688273b7e.cab</url>
 		</update>
 		<update extract="0">
 			<kb>KB5054156</kb>
@@ -119,49 +119,49 @@
 			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/ad9dbefc-fd26-4e9f-80cf-16743b6c4faa/public/Windows11.0-KB5121794-x64_870a6b16d4e0e0eeeaa02b5306df5b4ecb39f563.msu</url>
 		</update>
 		<update extract="0">
-			<kb>KB5127694</kb>
-			<date>2026/08/24</date>
-			<size>101.08 MB</size>
+			<kb>KB5137006</kb>
+			<date>2026/11/17</date>
+			<size>101.07 MB</size>
 			<category>General/26100/v26H2</category>
-			<name>Windows11.0-KB5127694-x64-NDP481.msu</name>
+			<name>Windows11.0-KB5137006-x64-NDP481.msu</name>
 			<description>Cumulative Update for .NET Framework for Windows 11 Versions 26H2</description>
-			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/c1521a9e-28f5-4040-8a13-b8df59c3b2a8/public/windows11.0-kb5127694-x64-ndp481_a1a6f6d3c61e46a77278881fc5f7245bcf09ce3f.msu</url>
+			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/4eaef8eb-d924-4e6d-9787-62d2c70ffb3b/public/windows11.0-kb5137006-x64-ndp481_9aefbbf462c9d70abd134efdb4479707ccd8c910.msu</url>
 		</update>
 		<update extract="0">
-			<kb>KB5127646</kb>
-			<date>2026/10/12</date>
-			<size>3.85 GB</size>
+			<kb>KB5132265</kb>
+			<date>2026/11/19</date>
+			<size>4.50 GB</size>
 			<category>General/28000</category>
-			<name>Windows11.0-KB5127646-x64.msu</name>
+			<name>Windows11.0-KB5132265-x64.msu</name>
 			<description>Cumulative Update for Windows 11 Versions 26H1</description>
-			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/23a416b1-3cfa-451b-8ca3-186075b34a87/public/windows11.0-kb5127646-x64_1581b4e504578c7885f2ce34a86c37f785bef551.msu</url>
+			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/26313dda-221a-4e26-859b-03c47441f9a6/public/windows11.0-kb5132265-x64_737c6e23c7abd191465694239206cb71ccb3babf.msu</url>
 		</update>
 		<update extract="0">
-			<kb>KB5127649</kb>
-			<date>2026/09/10</date>
-			<size>7.13 MB</size>
+			<kb>KB5132805</kb>
+			<date>2026/11/08</date>
+			<size>339.20 MB</size>
 			<category>General/28000</category>
-			<name>Windows11.0-KB5127649-x64.cab</name>
-			<description>Setup Dynamic Update for Windows 11 Versions 26H1</description>
-			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/f649fde3-cba5-4079-bec7-d39e0e065a07/public/windows11.0-kb5127649-x64_f574340df7b19223ac10b8a349f9d954b70465b7.cab</url>
-		</update>
-		<update extract="0">
-			<kb>KB5127651</kb>
-			<date>2026/10/12</date>
-			<size>146.81 MB</size>
-			<category>General/28000</category>
-			<name>Windows11.0-KB5127651-x64.cab</name>
+			<name>Windows11.0-KB5132805-x64.cab</name>
 			<description>Safe OS Dynamic Update for Windows 11 Versions 26H1</description>
-			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/8993e0c2-d647-41ef-845c-7180f9cf44e8/public/windows11.0-kb5127651-x64_8e6db5b96fe3acffad2bd56326be82910675e888.cab</url>
+			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/3c45405f-8af6-40c4-8cdf-1287388d64ae/public/windows11.0-kb5132805-x64_f1466dd3ca3373a2ef1b73cdfc405751f55d812c.cab</url>
 		</update>
 		<update extract="0">
-			<kb>KB5127691</kb>
-			<date>2026/10/09</date>
-			<size>44.74 MB</size>
+			<kb>KB5135185</kb>
+			<date>2026/11/11</date>
+			<size>8.55 MB</size>
 			<category>General/28000</category>
-			<name>Windows11.0-KB5127691-x64-NDP481.msu</name>
+			<name>Windows11.0-KB5135185-x64.cab</name>
+			<description>Setup Dynamic Update for Windows 11 Versions 26H1</description>
+			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/8e5578c2-3106-44e8-a60d-a84e542f1b35/public/windows11.0-kb5135185-x64_20deccb35ac76ae75644f3ab863144c416ad489a.cab</url>
+		</update>
+		<update extract="0">
+			<kb>KB5137005</kb>
+			<date>2026/11/17</date>
+			<size>44.73 MB</size>
+			<category>General/28000</category>
+			<name>Windows11.0-KB5137005-x64-NDP481.msu</name>
 			<description>Cumulative Update for .NET Framework for Windows 11 Versions 26H1</description>
-			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/0bff3b28-e4f1-4d75-9f94-84732d164da5/public/windows11.0-kb5127691-x64-ndp481_a326fd37ac15bdae1276814a4112d54b7b24b2eb.msu</url>
+			<url>http://dl.delivery.mp.microsoft.com/filestreamingservice/files/3698c5bb-34b5-403e-aaa6-c4e588dae39a/public/windows11.0-kb5137005-x64-ndp481_2611a9c001fd75f7dbff87a34a5faa6d2d4e232b.msu</url>
 		</update>
 	</updates>
 </hotfixlist>
