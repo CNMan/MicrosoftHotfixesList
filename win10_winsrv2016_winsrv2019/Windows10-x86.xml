@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<hotfixlist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" updated="2026/11/13" architecture="x86" version="Windows10">
+<hotfixlist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" updated="2026/12/10" architecture="x86" version="Windows10">
 	<updates>
 		<update extract="0">
 			<kb>KB1000000</kb>
-			<date>2023/05/10</date>
-			<size>5.99 KB</size>
+			<date>2026/11/13</date>
+			<size>6.33 KB</size>
 			<category>General</category>
 			<name>Information-ReadMe.txt</name>
 			<description>Info to differentiate updates based on build number</description>
@@ -47,40 +47,40 @@
 			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/crup/2025/10/windows10.0-kb5068794-x86_6cf77fd5b0f590fda58604e3cd2cc7b1fa0ea1c3.cab</url>
 		</update>
 		<update extract="0">
-			<kb>KB5127684</kb>
-			<date>2026/10/09</date>
-			<size>34.69 MB</size>
-			<category>General/14393</category>
-			<name>Windows10.0-KB5127684-x86-NDP48.msu</name>
-			<description>Cumulative Update for .NET Framework for Windows 10 Version 1607</description>
-			<url>http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2026/10/windows10.0-kb5127684-x86-ndp48_f9c13ae37595c742e127a55eb7a0f03aa973a7a2.msu</url>
-		</update>
-		<update extract="0">
-			<kb>KB5131083</kb>
-			<date>2026/10/31</date>
+			<kb>KB5134638</kb>
+			<date>2026/11/27</date>
 			<size>5.71 MB</size>
 			<category>General/14393</category>
-			<name>Windows10.0-KB5131083-x86.msu</name>
+			<name>Windows10.0-KB5134638-x86.msu</name>
 			<description>Servicing Stack Update for Windows 10 Version 1607</description>
-			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2026/11/windows10.0-kb5131083-x86_09c0cde28e19c8a63ee7561352ba9d33dbd9ee67.msu</url>
+			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5134638-x86_14823b08ce6e0f1411402ae892ea3d8e1cd0beb4.msu</url>
 		</update>
 		<update extract="0">
-			<kb>KB5131093</kb>
-			<date>2026/11/08</date>
-			<size>171.84 MB</size>
+			<kb>KB5134646</kb>
+			<date>2026/12/06</date>
+			<size>174.76 MB</size>
 			<category>General/14393</category>
-			<name>Windows10.0-KB5131093-x86.cab</name>
+			<name>Windows10.0-KB5134646-x86.cab</name>
 			<description>Safe OS Dynamic Update for Windows 10 Version 1607</description>
-			<url>http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/crup/2026/11/windows10.0-kb5131093-x86_45483c1d8fff6aae4151305f2e66eaed62ef6e4d.cab</url>
+			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/crup/2026/12/windows10.0-kb5134646-x86_f90d7f985396e24efdc6e1d395973cb595a06337.cab</url>
 		</update>
 		<update extract="0">
-			<kb>KB5131291</kb>
-			<date>2026/11/05</date>
-			<size>1.03 GB</size>
+			<kb>KB5137295</kb>
+			<date>2026/12/04</date>
+			<size>34.95 MB</size>
 			<category>General/14393</category>
-			<name>Windows10.0-KB5131291-x86.msu</name>
+			<name>Windows10.0-KB5137295-x86-NDP48.msu</name>
+			<description>Cumulative Update for .NET Framework for Windows 10 Version 1607</description>
+			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137295-x86-ndp48_458ef246722e139b13b09506de04b1c659ce9c8e.msu</url>
+		</update>
+		<update extract="0">
+			<kb>KB5143581</kb>
+			<date>2026/12/09</date>
+			<size>0.99 GB</size>
+			<category>General/14393</category>
+			<name>Windows10.0-KB5143581-x86.msu</name>
 			<description>Cumulative Update for Windows 10 Version 1607</description>
-			<url>http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2026/11/windows10.0-kb5131291-x86_3f5c1bf0a020fc6faa95b4d5235410c0029f2f22.msu</url>
+			<url>http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5143581-x86_f0e314d6c3678a8aa8da85363f1dfb8f952b4c8a.msu</url>
 		</update>
 		<update extract="0">
 			<kb>KB4087642</kb>
@@ -119,31 +119,31 @@
 			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/crup/2025/10/windows10.0-kb5068795-x86_5c89d836dc4319a961890caff308905872ad1cce.cab</url>
 		</update>
 		<update extract="0">
-			<kb>KB5127685</kb>
-			<date>2026/10/09</date>
-			<size>52.27 MB</size>
+			<kb>KB5134647</kb>
+			<date>2026/12/06</date>
+			<size>129.48 MB</size>
 			<category>General/17763</category>
-			<name>Windows10.0-KB5127685-x86-NDP48.msu</name>
-			<description>Cumulative Update for .NET Framework for Windows 10 Version 1809</description>
-			<url>http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2026/10/windows10.0-kb5127685-x86-ndp48_a0d22924bd476ddca4960f99ffd33f0ad89b7476.msu</url>
-		</update>
-		<update extract="0">
-			<kb>KB5131094</kb>
-			<date>2026/11/08</date>
-			<size>135.17 MB</size>
-			<category>General/17763</category>
-			<name>Windows10.0-KB5131094-x86.cab</name>
+			<name>Windows10.0-KB5134647-x86.cab</name>
 			<description>Safe OS Dynamic Update for Windows 10 Version 1809</description>
-			<url>http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/crup/2026/11/windows10.0-kb5131094-x86_95c1708384c21273186dd0ae461a38a870757df7.cab</url>
+			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/crup/2026/12/windows10.0-kb5134647-x86_a52b25271e125f0db236d5a096f5a917e1750a32.cab</url>
 		</update>
 		<update extract="0">
-			<kb>KB5136490</kb>
-			<date>2026/11/11</date>
-			<size>510.16 MB</size>
+			<kb>KB5137289</kb>
+			<date>2026/12/04</date>
+			<size>52.80 MB</size>
 			<category>General/17763</category>
-			<name>Windows10.0-KB5136490-x86.msu</name>
+			<name>Windows10.0-KB5137289-x86-NDP48.msu</name>
+			<description>Cumulative Update for .NET Framework for Windows 10 Version 1809</description>
+			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137289-x86-ndp48_992ace88d0a02e9dbdbf996b155fdb4d27550ddd.msu</url>
+		</update>
+		<update extract="0">
+			<kb>KB5143582</kb>
+			<date>2026/12/09</date>
+			<size>503.85 MB</size>
+			<category>General/17763</category>
+			<name>Windows10.0-KB5143582-x86.msu</name>
 			<description>Cumulative Update for Windows 10 Version 1809</description>
-			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/updt/2026/11/windows10.0-kb5136490-x86_5d3b533e0e8ba9de9fed56d5968bbc47fe5850d5.msu</url>
+			<url>http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5143582-x86_de0df55ecafae76bfcbc123a4394b11e2814dc32.msu</url>
 		</update>
 		<update extract="0">
 			<kb>KB5007401</kb>
@@ -182,31 +182,31 @@
 			<url>http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2026/08/windows10.0-kb5126256-x86_ced9ce909638ea6c5d4a4b713683270801bb8ea0.msu</url>
 		</update>
 		<update extract="0">
-			<kb>KB5127683</kb>
-			<date>2026/10/09</date>
-			<size>49.51 MB</size>
+			<kb>KB5134648</kb>
+			<date>2026/12/06</date>
+			<size>136.29 MB</size>
 			<category>General/19041</category>
-			<name>Windows10.0-KB5127683-x86-NDP48.msu</name>
-			<description>Cumulative Update for .NET Framework for Windows 10 Versions 20H1-22H2</description>
-			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2026/10/windows10.0-kb5127683-x86-ndp48_afa79447ca678aff2b8568f5b26ebeef4d459f94.msu</url>
-		</update>
-		<update extract="0">
-			<kb>KB5131095</kb>
-			<date>2026/11/08</date>
-			<size>137.24 MB</size>
-			<category>General/19041</category>
-			<name>Windows10.0-KB5131095-x86.cab</name>
+			<name>Windows10.0-KB5134648-x86.cab</name>
 			<description>Safe OS Dynamic Update for Windows 10 Versions 20H1-22H2</description>
-			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/crup/2026/11/windows10.0-kb5131095-x86_de9f06f077d0e600eeaeccd9ef9fdcc37f5ba12c.cab</url>
+			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/crup/2026/12/windows10.0-kb5134648-x86_10e4fdb8a73c54611741105d352f348a5d166555.cab</url>
 		</update>
 		<update extract="0">
-			<kb>KB5136493</kb>
-			<date>2026/11/11</date>
-			<size>565.98 MB</size>
+			<kb>KB5137288</kb>
+			<date>2026/12/04</date>
+			<size>50.06 MB</size>
 			<category>General/19041</category>
-			<name>Windows10.0-KB5136493-x86.msu</name>
+			<name>Windows10.0-KB5137288-x86-NDP48.msu</name>
+			<description>Cumulative Update for .NET Framework for Windows 10 Versions 20H1-22H2</description>
+			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137288-x86-ndp48_5398c9b40446999f7b17253eeb1fd9e5bd5c64ff.msu</url>
+		</update>
+		<update extract="0">
+			<kb>KB5143583</kb>
+			<date>2026/12/09</date>
+			<size>560.53 MB</size>
+			<category>General/19041</category>
+			<name>Windows10.0-KB5143583-x86.msu</name>
 			<description>Cumulative Update for Windows 10 Versions 20H1-22H2</description>
-			<url>http://wsus.ds.download.windowsupdate.com/c/msdownload/update/software/updt/2026/11/windows10.0-kb5136493-x86_20445b8ad70c7d6886a1e37438ea85d17328287c.msu</url>
+			<url>http://wsus.ds.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5143583-x86_76594d0f35acfd919e5be523d526f64e854a0c99.msu</url>
 		</update>
 		<update extract="0">
 			<kb>KB5000736</kb>
